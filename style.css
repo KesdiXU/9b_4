@@ -68,7 +68,7 @@ li.dropdown {
     display: block;
 }
 
-header-halaman {
+.header-halaman {
     background-color: white;
     text-align: center;
     padding: 20px;
